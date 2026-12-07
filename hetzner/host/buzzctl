@@ -113,7 +113,7 @@ serve() {
 }
 
 migrate_with() { # migrate_with LOCKFILE
-  compose_with "$1" run --rm --no-deps --entrypoint /usr/local/bin/buzz-admin relay migrate
+  compose_with "$1" run --rm --no-deps --entrypoint /usr/local/bin/buzz-admin migrate
 }
 
 deploy() {
