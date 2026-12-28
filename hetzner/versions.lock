@@ -2,8 +2,8 @@
 # KEY=VALUE only: this file is passed to `docker compose --env-file` and sourced by scripts.
 # Bump it through a PR; merging the PR is the approval to upgrade.
 UPSTREAM_REPO=https://github.com/block/buzz
-UPSTREAM_COMMIT=c67eddfb38e2d5f843f463de9636fb3cc36de739
-BUZZ_IMAGE=ghcr.io/block/buzz:sha-c67eddf@sha256:a3065cec3ebc48491e486a5a4c7a83fb97c92f2e0371e67aa0785daf91773dfe
+UPSTREAM_COMMIT=665118f744268e69972f1769a9ae52911081a364
+BUZZ_IMAGE=ghcr.io/block/buzz:sha-665118f@sha256:091bcfcef9b28bd69b271269d7a2cb3923866492a562cd649782a905a2944506
 POSTGRES_IMAGE=postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
 REDIS_IMAGE=redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
 SILO_IMAGE=pgsty/silo:RELEASE.2026-09-16T00-00-00Z@sha256:635197cb9f36d01bee221d34d1c7d7960f6a95c48b0b6c01d99cd13bdae51a46
